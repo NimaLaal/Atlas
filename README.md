@@ -1,3 +1,10 @@
+
+
+https://github.com/user-attachments/assets/f8d23817-65c6-4a42-8169-790f8d893bb6
+
+
+
+
 # Atlas
 
 Bayesian inference for pulsar timing arrays in JAX, with gradient-based sampling
