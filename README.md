@@ -1,6 +1,23 @@
 
 
-https://github.com/user-attachments/assets/7a91e986-4377-4a71-b175-0b4c5c78547b
+<div align="center">
+
+# Atlas Assistant
+
+**A local AI assistant for [Atlas](https://github.com/PTAGlobalFitters/Atlas): ask questions, or describe a pulsar-timing analysis in plain English and watch it run.**
+
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![Ollama](https://img.shields.io/badge/LLM-Ollama%20(local)-000000)
+![JAX](https://img.shields.io/badge/Atlas-JAX%20%2F%20NumPyro-orange)
+![Gradio](https://img.shields.io/badge/UI-Gradio-F97316)
+
+<video src="https://github.com/user-attachments/assets/7a91e986-4377-4a71-b175-0b4c5c78547b" controls muted width="85%"></video>
+
+<sub>Plain-English request → validated Atlas config → live NUTS sampling → posterior summary, all running locally.</sub>
+
+[**How it works**](#how-it-works) · [**Run it**](#setup-in-your-existing-atlas-virtual-environment) · [**Evaluation**](#evaluation)
+
+</div>
 
 
 
